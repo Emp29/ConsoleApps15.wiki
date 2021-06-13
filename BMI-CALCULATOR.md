@@ -34,12 +34,11 @@ For most adults, BMI gives a good estimate of your weight-related health risks. 
 ## Testing
 ### Console Screen Shots (12 Marks)
 *The student should add one or more example screen shot(s) here which shows the application from start to finish*
-1. Starting the Application
-2. Inputting values
-3. Outputting results
-4. Displaying a message to BAME groups    
+1. Launching the application
+2. Input of values
+3. Output of results
+4. Messages displayed to BAME groups    
 
-*Please replace these examples*    
 ![BMI Calculator](https://github.com/BNU-CO453/ConsoleApps15/blob/master/ConsoleAppProject/Images/Console-BMI.jpg)    
 ### Web Screen Shots (12 Marks)
 *Please replace these examples*    
